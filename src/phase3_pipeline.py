@@ -262,7 +262,9 @@ def prepare_verifier_frames(
     splits: tuple[str, ...] = ("train", "dev"),
     raw_corpus: Path = RAW_CORPUS,
 ) -> tuple[pd.DataFrame, ...]:
-    """claim / evidence / label frames for train and dev.
+    """Claim / evidence / label frames for the requested splits, in order.
+
+    Defaults to train and dev; product startup requests train only.
 
     SUPPORT/CONTRADICT evidence = gold rationale sentences (~2 sentences).
     NO_EVIDENCE evidence = the 2 most claim-similar sentences of a cited

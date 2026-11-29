@@ -9,7 +9,8 @@ screenshots used in the Phase 5 report.
     python src/app.py --port 8765             # in another terminal
     python scripts/browser_e2e.py --url http://127.0.0.1:8765
 
-Exit code 0 means every check passed. Nothing is sent outside 127.0.0.1.
+Exit code 0 means every check passed. The default --url targets 127.0.0.1;
+use only a task-owned server, since claims are submitted to the supplied URL.
 """
 
 from __future__ import annotations

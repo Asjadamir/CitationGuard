@@ -2,7 +2,8 @@
 
 This file is the project's committed home for project-intrinsic agent knowledge: build, test, release, architecture, and sharp-edge notes that should travel with the code.
 
-- Local setup, API contract, checks and hosting exclusions: `README.md`. Accepted scope and actual validation evidence: `docs/PRODUCT.md`.
+- Local setup, API contract, checks and hosting exclusions: `README.md`. Historical scope: `docs/PRODUCT.md`; current executable evidence and reproduction caveats: `docs/phase6_validation.md`.
+- Final report source/build: `reports/final_report.md`, `python reports/build_final_report.py` (install `requirements-report.txt`); output is root `F26-04_final_report.pdf`.
 - Run the app with `python src/app.py`; test imports use `src/` on the Python path (`pyproject.toml`). Research scripts retain their direct-file entry points.
 - Raw SciFact is intentionally untracked. Install with `python scripts/setup_data.py`; preserve original sentence boundaries/zero-based IDs. Missing data is an explicit error, never a synthetic fallback.
 - Reuse the Phase 3 comparison-feature verifier and Phase 4 hybrid retrieval. Product training must use train CSVs only; supplied historical metrics are not proof of new accuracy. Threshold/model limitations are explained in `README.md`.

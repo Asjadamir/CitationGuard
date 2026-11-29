@@ -1,5 +1,10 @@
 # Product scope and acceptance record
 
+> Historical Phase 5 record, preserved with the approved website integration.
+> For checks rerun on the combined Phase 6 checkout, see
+> [phase6_validation.md](phase6_validation.md). The final report qualifies older
+> train-only selection, annotation-gap and selective-risk interpretations.
+
 ## Discovery (2026-11-21)
 
 Read the complete original README, `F26-04.pdf` (4 pages),

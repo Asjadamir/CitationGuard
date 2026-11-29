@@ -1,0 +1,2 @@
+# Final PDF builder only; runtime/notebook packages are not needed.
+reportlab==5.1.0
